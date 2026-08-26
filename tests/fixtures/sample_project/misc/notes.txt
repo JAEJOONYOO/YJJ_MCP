@@ -1,0 +1,1 @@
+This is a plain .txt file. It is intentionally NOT a supported extension, to verify analyze_file's unsupported-type error path.

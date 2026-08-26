@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150">
+  <rect x="10" y="10" width="280" height="130" fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="60" cy="75" r="30" fill="steelblue"/>
+  <text x="110" y="60" font-size="16">Sample SVG diagram</text>
+  <text x="110" y="90" font-size="12">for File Analysis MCP</text>
+</svg>

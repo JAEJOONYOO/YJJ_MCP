@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "file-analysis": {
+      "command": "C:\\Users\\20229\\Desktop\\MCP\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "file_analysis_mcp.server"],
+      "env": {
+        "TESSERACT_CMD": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe"
+      }
+    }
+  }
+}

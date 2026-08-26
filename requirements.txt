@@ -1,0 +1,6 @@
+mcp
+pdfplumber
+python-docx
+python-pptx
+Pillow
+pytesseract
